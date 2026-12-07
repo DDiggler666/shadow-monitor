@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Shadow Monitor
+Comment=WiFi and BLE device monitor
+Exec=/usr/bin/python3 /path/to/shadow-monitor/airsniff.py
+Path=/path/to/shadow-monitor
+Icon=/path/to/shadow-monitor/icon.png
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true
